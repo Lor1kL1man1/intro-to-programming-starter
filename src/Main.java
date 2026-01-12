@@ -14,18 +14,18 @@ public class Main {
         // Create a Scanner object to read input from the user
         Scanner scanner = new Scanner(System.in);
         
-        // TODO: Read the first integer from the user
+        // Read the first integer from the user
         System.out.print("Enter the first number: ");
         int firstNumber = scanner.nextInt();
         
-        // TODO: Read the second integer from the user
+        // Read the second integer from the user
         System.out.print("Enter the second number: ");
         int secondNumber = scanner.nextInt();
         
-        // TODO: Calculate the sum of the two numbers
+        // Calculate the sum of the two numbers
         int sum = firstNumber + secondNumber;
         
-        // TODO: Print the result
+        // Print the result
         System.out.println("The sum is: " + sum);
         
         // Close the scanner

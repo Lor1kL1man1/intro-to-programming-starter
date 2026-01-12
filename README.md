@@ -34,7 +34,8 @@ The program will:
 
 ## Tips for Beginners
 
-- Read the TODO comments in the code - they explain what each part does
+- Read the comments in the code - they explain what each part does
+- The only TODO is to replace the placeholder name and ID with your own
 - Try changing the code and see what happens!
 - If you get errors, read them carefully - they usually tell you what's wrong
 - Remember to compile your code every time you make changes
